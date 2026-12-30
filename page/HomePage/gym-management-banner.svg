@@ -1,0 +1,53 @@
+<svg width="1600" height="620" viewBox="0 0 1600 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
+  <title id="title">Gym Management</title>
+  <desc id="description">A modern gym management banner with a bold fitness silhouette and dashboard-inspired details.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#04232E"/>
+      <stop offset="1" stop-color="#073B4C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="1000" y1="60" x2="1470" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06D6A0"/>
+      <stop offset="1" stop-color="#118AB2"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="620" rx="28" fill="url(#background)"/>
+  <circle cx="1320" cy="150" r="230" fill="#06D6A0" opacity="0.12" filter="url(#glow)"/>
+  <circle cx="1510" cy="540" r="190" fill="#FFC145" opacity="0.09"/>
+
+  <g opacity="0.16" stroke="#CDD8DB" stroke-width="2">
+    <path d="M820 90H1510M820 180H1510M820 270H1510M820 360H1510M820 450H1510"/>
+    <path d="M900 50V520M1030 50V520M1160 50V520M1290 50V520M1420 50V520"/>
+  </g>
+
+  <g transform="translate(980 110)" fill="url(#accent)">
+    <circle cx="245" cy="72" r="34"/>
+    <path d="M228 112C191 132 174 172 185 215L208 304L150 424C142 440 151 460 169 466C184 471 199 464 207 450L278 334L323 238L373 315L398 447C401 466 418 478 436 474C454 470 465 452 460 434L430 271L377 159C360 123 330 104 296 103L228 112Z"/>
+    <path d="M204 148L108 230C95 241 94 261 105 274C117 287 137 288 150 276L263 190L204 148Z"/>
+    <path d="M373 160L480 219C496 228 501 248 492 264C482 279 462 284 446 275L339 219L373 160Z"/>
+    <path d="M112 224L64 199C48 191 29 198 22 214C14 230 21 249 37 257L97 286L112 224Z"/>
+    <path d="M480 219L535 191C551 183 570 190 578 206C585 222 579 241 563 249L497 280L480 219Z"/>
+  </g>
+
+  <g fill="#CDD8DB" opacity="0.42">
+    <rect x="1090" y="500" width="34" height="44" rx="8"/>
+    <rect x="1140" y="470" width="34" height="74" rx="8"/>
+    <rect x="1190" y="430" width="34" height="114" rx="8"/>
+    <rect x="1240" y="390" width="34" height="154" rx="8" fill="#06D6A0"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" fill="#CDD8DB">
+    <text x="110" y="190" font-size="28" letter-spacing="5" fill="#06D6A0">HOME PAGE</text>
+    <text x="105" y="285" font-size="76" font-weight="700" fill="#F0F4F5">Gym</text>
+    <text x="105" y="370" font-size="76" font-weight="700" fill="#F0F4F5">Management</text>
+    <text x="110" y="430" font-size="25">Train smarter. Manage better.</text>
+  </g>
+
+  <rect x="110" y="482" width="178" height="54" rx="27" fill="#06D6A0"/>
+  <text x="199" y="517" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#04232E">GET STARTED</text>
+</svg>
